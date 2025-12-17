@@ -1,0 +1,106 @@
+:root {
+  --font-family-sans-serif: 'Inter', system-ui, -apple-system, sans-serif;
+  --bs-body-font-family: var(--font-family-sans-serif);
+  --bs-primary: #4F46E5; /* Indigo 600 */
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-secondary: #64748B; /* Slate 500 */
+  --bs-success: #10B981; /* Emerald 500 */
+  --bs-warning: #F59E0B; /* Amber 500 */
+  --bs-danger: #EF4444; /* Red 500 */
+  --bs-light: #F8FAFC; /* Slate 50 */
+  --bs-dark: #1E293B; /* Slate 800 */
+  
+  --card-border-radius: 16px;
+  --btn-border-radius: 10px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  background-color: #F1F5F9; /* Slate 100 */
+  color: #334155; /* Slate 700 */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Common Components */
+.card {
+  border-radius: var(--card-border-radius);
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn {
+  border-radius: var(--btn-border-radius);
+  font-weight: 500;
+  padding: 0.625rem 1.25rem;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: #4338CA;
+  border-color: #4338CA;
+  transform: translateY(-1px);
+}
+
+.form-control {
+  border-radius: 10px;
+  border-color: #E2E8F0;
+  padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Navbar overrides */
+.navbar {
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.nav-link {
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link.active {
+  background-color: rgba(79, 70, 229, 0.1);
+  color: var(--bs-primary) !important;
+  font-weight: 600;
+}
