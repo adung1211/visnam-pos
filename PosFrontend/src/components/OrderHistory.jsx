@@ -7,7 +7,6 @@ const OrderHistory = () => {
     const [orders, setOrders] = useState([]);
     const [loading, setLoading] = useState(true);
 
-    // Derived statistics - no need for state!
     const stats = useMemo(() => {
         const revenue = orders.reduce((sum, order) => sum + order.totalAmount, 0);
         const count = orders.length;
@@ -74,7 +73,6 @@ const OrderHistory = () => {
         <Container className="py-4 px-md-5">
             <h3 className="mb-4 fw-bold">Dashboard & Order History</h3>
             
-            {/* Stats Cards */}
             <Row className="g-4 mb-5">
                 <Col md={4}>
                     <Card className="border-0 shadow-sm h-100 bg-primary text-white">
@@ -117,7 +115,6 @@ const OrderHistory = () => {
                 </Col>
             </Row>
 
-            {/* Orders Table */}
             <Card className="shadow-sm border-0 overflow-hidden">
                 <Card.Header className="bg-white py-3 border-bottom border-light">
                     <h5 className="mb-0 fw-bold">Recent Orders</h5>

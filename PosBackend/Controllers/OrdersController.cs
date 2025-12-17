@@ -19,7 +19,6 @@ namespace PosBackend.Controllers
             _hubContext = hubContext;
         }
 
-        // POST: api/orders
         [HttpPost]
         public async Task<ActionResult<Order>> CreateOrder([FromBody] CreateOrderRequest request)
         {
@@ -30,13 +29,11 @@ namespace PosBackend.Controllers
 
             var order = _orderService.CreateOrder(request.Items);
             
-            // Broadcast the new order to all connected clients
             await _hubContext.Clients.All.SendAsync("ReceiveOrder", order);
 
             return Ok(order);
         }
         
-        // GET: api/orders
         [HttpGet]
         public ActionResult<List<Order>> GetAll()
         {

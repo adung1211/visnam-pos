@@ -1,14 +1,14 @@
 :root {
   --font-family-sans-serif: 'Inter', system-ui, -apple-system, sans-serif;
   --bs-body-font-family: var(--font-family-sans-serif);
-  --bs-primary: #4F46E5; /* Indigo 600 */
+  --bs-primary: #4F46E5;
   --bs-primary-rgb: 79, 70, 229;
-  --bs-secondary: #64748B; /* Slate 500 */
-  --bs-success: #10B981; /* Emerald 500 */
-  --bs-warning: #F59E0B; /* Amber 500 */
-  --bs-danger: #EF4444; /* Red 500 */
-  --bs-light: #F8FAFC; /* Slate 50 */
-  --bs-dark: #1E293B; /* Slate 800 */
+  --bs-secondary: #64748B;
+  --bs-success: #10B981;
+  --bs-warning: #F59E0B;
+  --bs-danger: #EF4444;
+  --bs-light: #F8FAFC;
+  --bs-dark: #1E293B;
   
   --card-border-radius: 16px;
   --btn-border-radius: 10px;
@@ -16,12 +16,11 @@
 
 body {
   font-family: var(--bs-body-font-family);
-  background-color: #F1F5F9; /* Slate 100 */
-  color: #334155; /* Slate 700 */
+  background-color: #F1F5F9;
+  color: #334155;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -40,7 +39,6 @@ body {
   background: #94A3B8;
 }
 
-/* Common Components */
 .card {
   border-radius: var(--card-border-radius);
   border: none;
@@ -78,7 +76,6 @@ body {
   box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
 }
 
-/* Animations */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
@@ -88,7 +85,6 @@ body {
   animation: fadeIn 0.4s ease-out forwards;
 }
 
-/* Navbar overrides */
 .navbar {
   backdrop-filter: blur(8px);
   background-color: rgba(255, 255, 255, 0.9) !important;

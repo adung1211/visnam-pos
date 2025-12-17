@@ -1,7 +1,7 @@
 import axios from 'axios';
 import * as signalR from '@microsoft/signalr';
 
-const BASE_URL = 'http://localhost:5209'; // Using HTTP for easier local development
+const BASE_URL = 'http://localhost:5209';
 const API_URL = `${BASE_URL}/api`;
 
 const apiClient = axios.create({

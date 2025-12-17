@@ -3,7 +3,6 @@ import { Container, Row, Col, Card, Button, ListGroup, Badge, Alert, Form, Input
 import { ShoppingCart, Plus, Minus, Trash2, CheckCircle, Search, Coffee, Cake, CupSoda, Tag } from 'lucide-react';
 import { getProducts, createOrder } from '../services/api';
 
-// Dummy data fallback if API fails
 const CATEGORIES = [
     { id: 'all', name: 'All Menu', icon: Tag },
     { id: 'Coffee', name: 'Coffee', icon: Coffee },
