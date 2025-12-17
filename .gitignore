@@ -1,1 +1,14 @@
-/PosBackend/bin/
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE Directories (Root level)
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+
+# Logs
+*.log
